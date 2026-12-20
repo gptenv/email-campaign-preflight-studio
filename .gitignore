@@ -1,4 +1,4 @@
-node_modules/
+node_modules
 dist/
 pages/_worker.js
 .env*
