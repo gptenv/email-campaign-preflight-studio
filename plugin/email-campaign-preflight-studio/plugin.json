@@ -1,0 +1,28 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "email-campaign-preflight-studio",
+  "version": "1.0.0",
+  "description": "Review email campaign variants before launch.",
+  "author": {
+    "name": "gptenv"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/gptenv/email-campaign-preflight-studio",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Email Campaign Preflight Studio",
+        "shortDescription": "Review email campaign variants",
+        "longDescription": "Inspect email HTML, tracking, personalization and campaign variants.",
+        "developerName": "gptenv",
+        "category": "Productivity",
+        "capabilities": [
+          "Interactive"
+        ],
+        "defaultPrompt": "Review these email campaign variants before launch.",
+        "logo": "./assets/icon.svg",
+        "composerIcon": "./assets/icon.svg"
+      }
+    }
+  }
+}
